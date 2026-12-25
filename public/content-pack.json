@@ -1,0 +1,98 @@
+{
+  "packVersion": "2026-W52",
+  "updatedAt": "2026-12-25T00:00:00Z",
+  "theme": {
+    "id": "strawberry-picnic",
+    "titleZh": "草莓野餐季",
+    "titleEn": "Strawberry Picnic Season",
+    "subtitleZh": "和小动物一起去野餐",
+    "subtitleEn": "Go on a picnic with animal friends",
+    "badgeEmoji": "🍓",
+    "accentColor": "#ff6f91"
+  },
+  "extraStories": [
+    {
+      "id": "pack-picnic-berries",
+      "kind": "story",
+      "op": "add",
+      "character": "bunny",
+      "item": "strawberry",
+      "scene": "picnic",
+      "zh": "野餐布上有 {a} 颗草莓，小兔又从篮子里拿出 {b} 颗。野餐布上一共有几颗草莓？",
+      "en": "There are {a} strawberries on the picnic blanket. The bunny takes {b} more out of the basket. How many strawberries are on the blanket?"
+    },
+    {
+      "id": "pack-picnic-cookies",
+      "kind": "story",
+      "op": "sub",
+      "character": "bear",
+      "item": "cookie",
+      "scene": "picnic",
+      "zh": "野餐时小熊带来 {a} 块饼干，大家吃掉了 {b} 块。还剩几块饼干？",
+      "en": "The bear brought {a} cookies to the picnic, and everyone ate {b}. How many cookies are left?"
+    },
+    {
+      "id": "pack-det-picnic-ants",
+      "kind": "detective",
+      "op": "add",
+      "character": "squirrel",
+      "itemA": "strawberry",
+      "itemB": "cherry",
+      "distractor": "butterfly",
+      "zh": "野餐篮里有 {a} 颗草莓和 {b} 颗樱桃，旁边飞来 {d} 只蝴蝶。篮子里一共有几颗果子？",
+      "en": "The picnic basket has {a} strawberries and {b} cherries, and {d} butterflies flutter nearby. How many berries are in the basket?"
+    },
+    {
+      "id": "pack-life-enough-picnic",
+      "kind": "enough",
+      "zh": "野餐垫上有 {have} 块小饼干，{need} 只小动物每只想吃 1 块，够不够？",
+      "en": "There are {have} cookies on the picnic blanket. {need} animals each want 1. Is it enough?"
+    },
+    {
+      "id": "pack-life-more-picnic",
+      "kind": "more_than",
+      "zh": "野餐时{who1}摘了 {n1} 颗草莓，{who2}摘了 {n2} 颗。{ask}比{other}多几颗？",
+      "en": "At the picnic, {who1} picked {n1} strawberries and {who2} picked {n2}. How many more did {ask} pick than {other}?"
+    }
+  ],
+  "extraJudgeItems": [
+    {
+      "id": "pack-judge-robot-berries",
+      "op": "sub",
+      "a": 7,
+      "b": 2,
+      "claimed": 9,
+      "style": "story",
+      "character": "robot",
+      "item": "strawberry",
+      "zh": "野餐垫上有 {a} 颗草莓，吃掉了 {b} 颗，还剩 {claimed} 颗。",
+      "en": "There were {a} strawberries on the picnic blanket. {b} were eaten, so {claimed} are left."
+    },
+    {
+      "id": "pack-judge-owl-apples",
+      "op": "add",
+      "a": 6,
+      "b": 4,
+      "claimed": 5,
+      "style": "equation",
+      "character": "owl",
+      "item": "apple"
+    },
+    {
+      "id": "pack-judge-bear-bananas",
+      "op": "add",
+      "a": 3,
+      "b": 4,
+      "claimed": 18,
+      "style": "story",
+      "character": "bear",
+      "item": "banana",
+      "zh": "野餐时有 {a} 根香蕉和 {b} 个橘子，一共有 {claimed} 个。",
+      "en": "At the picnic there are {a} bananas and {b} oranges, {claimed} altogether."
+    }
+  ],
+  "extraParentPrompts": [
+    { "type": "enough", "zh": "野餐分草莓时问问：每人 2 颗，这些够不够？", "en": "While sharing picnic strawberries, ask: if each gets 2, is it enough?" },
+    { "type": "know", "zh": "野餐时问孩子：你怎么知道够不够的？", "en": "At the picnic, ask: how do you know whether it is enough?" }
+  ]
+}

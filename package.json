@@ -1,0 +1,13 @@
+{
+  "name": "fruit-math-park",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "水果数学乐园 — a math game for 5–6 year olds",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/build.mjs",
+    "serve": "python3 -m http.server 8765",
+    "e2e": "node tests/e2e.mjs"
+  }
+}
